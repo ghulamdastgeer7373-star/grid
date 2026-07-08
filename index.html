@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <style>
+       *{
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+        font-family: sans-serif;
+       } 
+       #gallery{
+         width: 100%;
+         padding: 40px 0px;
+         background-color: #ccc;
+       }
+       #gallery h2 {
+        text-align: center;
+       }
+
+       .gallerymid {
+        max-width: 1320px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        background-color: #ccc;
+       }
+       .galleryitems img {
+        width: 100%;
+        height: 100%;
+       }
+
+       .gallerymid .galleryitems:nth-child(1){
+        grid-row: span 2;
+       }
+       .gallerymid .galleryitems:nth-child(3){
+        grid-row: span 2;
+       }
+       .gallerymid .galleryitems:nth-child(5){
+        grid-row: span 2;
+       }
+       .gallerymid .galleryitems:nth-child(7){
+        grid-row: span 2;
+       }
+       .gallerymid .galleryitems:nth-child(9){
+        grid-row: span 2;
+       }
+    </style>
+</head>
+<body>
+    <section id="gallery">
+        <h2>Masonry Grid Gallery</h2>
+    </section>
+    <div class="gallerymid">
+        <div class="galleryitems">
+            <img src="images/Vibrant-Clownfish-Wallpaper-Amidst-Flowing-Anemones-Serene-Waters-6720c4e68b0de.jpg">
+        </div>
+        <div class="galleryitems">
+            <img src="images/b87a43fbe30e74e2b6e1e11c19c19219.jpg">
+        </div>
+        <div class="galleryitems">
+            <img src="images/clownfish-665660202-4520615d4bf040b285c6a981cd9319b1.jpg">
+        </div>
+        <div class="galleryitems">
+            <img src="images/clowning-around-lee-mcchesney.jpg">
+        </div>
+        <div class="galleryitems">
+            <img src="images/fish-9382908_1280.jpg">
+        </div>
+        <div class="galleryitems">
+            <img src="images/istockphoto-1489575460-170667a.jpg">
+        </div>
+        <div class="galleryitems">
+            <img src="images/istockphoto-665187554-170667a.jpg">
+        </div>
+        <div class="galleryitems">
+            <img src="images/Ocellaris-Anemonefish-Amphiprion-ocellaris-photo-by-uwkwaj-source-at-iNaturalist.jpeg-nggid045935-ngg0dyn-0x500-00f0w010c010r110f110r010t010.jpeg">
+        </div>
+        <div class="galleryitems">
+            <img src="images/OIP.webp">
+        </div>
+        <div class="galleryitems">
+            <img src="images/pngtree-clownfish-swim-with-anemones-–-a-symbiotic-relationship-photo-image_51732000.jpg">
+        </div>
+    </div>
+</body>
+</html>
